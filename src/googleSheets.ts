@@ -2,16 +2,9 @@ export type SheetName = 'rsvp' | 'wishes';
 
 type SheetPayload = Record<string, string | number>;
 
-/**
- * Google Apps Script Web App URL (ends with /exec).
- * Deploy google-apps-script/code.gs, then either paste the URL below
- * or set VITE_GOOGLE_SCRIPT_URL in .env / Vercel environment variables.
- */
-const FALLBACK_SCRIPT_URL =
+/** Google Apps Script Web App URL for RSVP + Wishes (google-apps-script/code.gs). */
+const GOOGLE_SCRIPT_URL =
   'https://script.google.com/macros/s/AKfycbxtgORRbzp0ArKmGHKgXABfzl9Z-654lCjiCGH523yGU1fKn-FzfuLW1-xoLqxgydkBMw/exec';
-
-const GOOGLE_SCRIPT_URL: string =
-  (import.meta.env.VITE_GOOGLE_SCRIPT_URL as string | undefined)?.trim() || FALLBACK_SCRIPT_URL;
 
 export async function submitToGoogleSheet(sheet: SheetName, payload: SheetPayload): Promise<void> {
   if (!GOOGLE_SCRIPT_URL) {

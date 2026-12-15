@@ -17,6 +17,6 @@ Spreadsheet: https://docs.google.com/spreadsheets/d/1-pHC_V2MSUG2-977h1s39sxo0pa
 1. In the spreadsheet: **Extensions → Apps Script**, replace everything with `google-apps-script/code.gs`, save.
 2. Choose `setup` in the toolbar and click **Run** (authorize when asked). This creates the `RSVP` and `Wishes` tabs with headers.
 3. **Deploy → New deployment → Web app** — Execute as: *Me*, Who has access: *Anyone*. Copy the `/exec` URL.
-4. Set `VITE_GOOGLE_SCRIPT_URL` to that URL in `.env` (local) and in Vercel → Settings → Environment Variables, then redeploy.
+4. Put that URL in `GOOGLE_SCRIPT_URL` in `src/googleSheets.ts` (already set) and push.
 
 Wishes are saved to the sheet only; they are not shown on the invitation.
