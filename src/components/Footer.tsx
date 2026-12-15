@@ -1,0 +1,33 @@
+import React from 'react';
+import { Divider } from './Ornaments';
+import { WEDDING } from '../weddingConfig';
+
+export const Footer: React.FC = () => {
+  return (
+    <footer aria-label="Footer" className="relative py-20 sm:py-28 px-8 sm:px-6 text-center bg-transparent">
+      <div className="relative mx-auto max-w-lg">
+        <Divider className="mb-6" />
+
+        <h2 className="font-script text-gold-foil text-6xl sm:text-7xl leading-[1.2] tracking-normal">
+          With Love, Until Then
+        </h2>
+        <p className="mt-3 font-cormorant italic text-2xl sm:text-3xl text-[#1A1A1A]">{WEDDING.brideName} &amp; {WEDDING.groomName}</p>
+        <p className="mt-2 font-cinzel tracking-[0.35em] text-sm text-[#555]">{WEDDING.dateShort}</p>
+
+        <Divider className="mt-8" />
+
+        <p className="mt-10 font-cormorant text-base text-[#555]">
+          Want a beautiful wedding website like this? Create yours with{' '}
+          <a
+            target="_blank"
+            rel="noreferrer"
+            className="font-semibold text-[#8C6A2F] underline underline-offset-4 decoration-[#A68846]/50 hover:text-[#1A1A1A] transition-colors"
+            href="https://wa.me/94707819074"
+          >
+            invitemint
+          </a>
+        </p>
+      </div>
+    </footer>
+  );
+};
