@@ -1,4 +1,4 @@
-# Tharushi & Salinitha — Wedding Invitation
+# Tharushi & Salintha — Wedding Invitation
 
 Friday, 15 January 2027 · Taj Samudra Hotel, Samudra Ballroom · 8.00 AM – 3.30 PM (Poruwa 8.30 AM)
 

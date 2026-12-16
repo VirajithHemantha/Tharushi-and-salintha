@@ -3,7 +3,7 @@
 
 export const WEDDING = {
   brideName: 'Tharushi',
-  groomName: 'Salinitha',
+  groomName: 'Salintha',
   brideParents: 'Mr. & Mrs. Karunarathna',
   groomParents: 'Mr. & Mrs. Abeyrathna',
 

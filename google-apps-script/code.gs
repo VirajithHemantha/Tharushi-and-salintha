@@ -1,5 +1,5 @@
 /**
- * Tharushi & Salinitha — RSVP + Wishes → Google Sheets
+ * Tharushi & Salintha — RSVP + Wishes → Google Sheets
  *
  * Spreadsheet:
  * https://docs.google.com/spreadsheets/d/1-pHC_V2MSUG2-977h1s39sxo0paGT-Vsn6RXiijpPj8/edit
